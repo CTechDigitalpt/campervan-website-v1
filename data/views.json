@@ -4,7 +4,7 @@
     {
       "id": "right",
       "label": "Right side",
-      "image": ".../assets/images/campervan-right.webp",
+      "image": "./assets/images/campervan-right.webp",
       "width": 1774,
       "height": 887,
       "polygons": "polygons-right.json",
@@ -13,7 +13,7 @@
     {
       "id": "front",
       "label": "Front",
-      "image": ".../assets/images/campervan-front.webp",
+      "image": "../assets/images/campervan-front.webp",
       "width": 1754,
       "height": 896,
       "polygons": "polygons-front.json",
@@ -22,7 +22,7 @@
     {
       "id": "rear-closed",
       "label": "Rear Closed",
-      "image": ".../assets/images/campervan-rear-closed.webp",
+      "image": "/assets/images/campervan-rear-closed.webp",
       "width": 1754,
       "height": 896,
       "polygons": "polygons-rear-closed.json",
@@ -31,7 +31,7 @@
     {
       "id": "rear-open",
       "label": "Rear Open",
-      "image": ".../assets/images/campervan-rear-open.webp",
+      "image": "assets/images/campervan-rear-open.webp",
       "width": 1754,
       "height": 896,
       "polygons": "polygons-rear-open.json",
