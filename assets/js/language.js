@@ -21,7 +21,6 @@
       return;
     }
   } catch (_) {
-    // Continue without persistence when storage is unavailable.
   }
 
   button.addEventListener("click", () => {
@@ -29,7 +28,6 @@
     try {
       localStorage.setItem("campervan-language", language);
     } catch (_) {
-      // Navigation still works when storage is unavailable.
     }
 
     window.location.href = targetPage;
