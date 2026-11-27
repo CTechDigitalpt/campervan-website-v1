@@ -25,7 +25,6 @@ function getService(polygon){
   return english || {name:polygon.serviceId,tooltip:{},modal:{}};
 }
 function pick(service,part,key,fallback=''){return asText(service[part]?.[key] || fallback);}
-// Highlight all polygons that share the same serviceId as the hovered polygon.
 function highlightServiceGroup(serviceId){
   document.querySelectorAll('.zone').forEach(zone => {
     const isMatch = zone.dataset.serviceId === serviceId;
@@ -37,7 +36,6 @@ function placeTip(ev){ const el=$('tooltip'), rect=el.getBoundingClientRect(); c
 function previewImage(container,polygon,view,explicitPath,maxW,maxH,alt){
   container.replaceChildren();
   if(explicitPath){const img=document.createElement('img');img.src=explicitPath;img.alt=alt;img.loading='lazy';img.onerror=()=>{container.replaceChildren();previewImage(container,polygon,view,'',maxW,maxH,alt)};container.append(img);return;}
-  // Crop from the main WebP without canvas, inline images or Base64 data.
   const pts=polygon.points.trim().split(/\s+/).map(pair=>pair.split(',').map(Number));
   if(!pts.length||pts.some(p=>p.length!==2||p.some(n=>!Number.isFinite(n))))return;
   const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
@@ -48,7 +46,6 @@ function previewImage(container,polygon,view,explicitPath,maxW,maxH,alt){
   const img=document.createElement('img');img.src=view.image;img.alt=alt;img.style.width=(view.width*scale)+'px';img.style.height=(view.height*scale)+'px';img.style.maxWidth='none';img.style.maxHeight='none';img.style.transform=`translate(${-x*scale}px,${-y*scale}px)`;
   frame.append(img);container.append(frame);
 }
-// changed const to let in the following function to allow for the serviceId to be passed in and highlight all polygons with that serviceId
 function showTip(ev,polygon,element){
   const view=state.views[state.current],service=getService(polygon);hideTip();highlightServiceGroup(polygon.serviceId);element.classList.add('selected');
   $('tiptitle').textContent=pick(service,'tooltip','title',service.name);
@@ -56,7 +53,6 @@ function showTip(ev,polygon,element){
   previewImage($('tipimage'),polygon,view,pick(service,'tooltip','image'),235,115,service.name);
   $('tooltip').classList.add('visible');placeTip(ev);
 }
-// changed hidetip to hideTip and added highlightServiceGroup to remove the highlight from all polygons when the tooltip is hidden from above const changed const to let in the following function to allow for the serviceId to be passed in and highlight all polygons with that serviceId
 function openModal(polygon){
   hideTip();state.focused=document.activeElement;highlightServiceGroup(polygon.serviceId);
   const view=state.views[state.current],service=getService(polygon);
@@ -65,7 +61,6 @@ function openModal(polygon){
   previewImage($('modal-image'),polygon,view,pick(service,'modal','image'),480,210,service.name);
   const link=$('modal-link');link.textContent=pick(service,'modal','buttonText','View service information')+' ↗';
   const target=pick(service,'modal','link',`service-detail.html?service=${encodeURIComponent(polygon.serviceId)}&view=${encodeURIComponent(view.id)}`);
-  // Prevent unsafe URI schemes if JSON is edited incorrectly.
   try {const uri=new URL(target,location.href);link.href=['http:','https:'].includes(uri.protocol)?uri.href:'service-detail.html';}catch{link.href='service-detail.html';}
   $('modal').classList.add('open');$('modal').setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('close').focus();
 }
@@ -86,7 +81,6 @@ function buildStage(view,polygons){
   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox',`0 0 ${view.width} ${view.height}`);svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-label',view.label+' service areas');
   polygons.forEach((p,i)=>{
     if(typeof p.points!=='string')return;
-  // Changed const s=getService(p) with new const and poly.dataset and poly.setAttribute to let above changes for polygon shared serviceId highlighting and tooltip behavior
     const s=getService(p),poly=document.createElementNS('http://www.w3.org/2000/svg','polygon');
     poly.dataset.serviceId = asText(p.serviceId || '');
     poly.setAttribute('points',p.points);poly.setAttribute('class','zone');poly.setAttribute('tabindex','0');poly.setAttribute('role','button');poly.setAttribute('aria-label',asText(s.name||`Area ${i+1}`));
@@ -152,7 +146,6 @@ async function init(){
     const img=$('vehicle-img');if(img&&!img.complete){await Promise.race([new Promise(resolve=>{img.addEventListener('load',resolve,{once:true});img.addEventListener('error',resolve,{once:true})}),new Promise(resolve=>setTimeout(resolve,LOADER_DELAY_MS))]);}
   }catch(err){console.error(err);$('stage').innerHTML='';const p=document.createElement('p');p.className='fatal';p.textContent='Could not load the explorer configuration. Browsers cannot fetch JSON from a file:// address. Publish with GitHub Pages or access an HTTP website URL. Details: '+err.message;$('stage').append(p);}
   finally{
-    // Change the loader delay here in milliseconds. Example: 1200 = 1.2s.
     setTimeout(() => loadingDone(), LOADER_DELAY_MS);
   }
 }
