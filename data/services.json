@@ -1,0 +1,1332 @@
+{
+  "services": {
+    "front-01": {
+      "name": "Side Mirrors",
+      "category": "Front services",
+      "tooltip": {
+        "title": "Side Mirrors",
+        "description": "This service is shared across multiple front-view polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Mirrors",
+        "description": "Multiple front-view polygon zones share this serviceId because they are the same side mirror feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-01&view=front"
+      }
+    },
+    "front-02": {
+      "name": "Nudge Bar",
+      "category": "Front services",
+      "tooltip": {
+        "title": "Nudge Bar",
+        "description": "Explore nudge bar services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Nudge Bar",
+        "description": "Learn more about nudge bar repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-02&view=front"
+      }
+    },
+    "front-03": {
+      "name": "High Intensity Lighting",
+      "category": "Front services",
+      "tooltip": {
+        "title": "High Intensity Lighting",
+        "description": "This service is shared across multiple front-view polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "High Intensity Lighting",
+        "description": "Multiple front-view polygon zones share this serviceId because they are the same high intensity lighting feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-03&view=front"
+      }
+    },
+    "front-04": {
+      "name": "Winch",
+      "category": "Front services",
+      "tooltip": {
+        "title": "Winch",
+        "description": "Explore winch services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Winch",
+        "description": "Learn more about winch repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-04&view=front"
+      }
+    },
+    "front-05": {
+      "name": "Skid Plate",
+      "category": "Front services",
+      "tooltip": {
+        "title": "Skid Plate",
+        "description": "Explore skid plate services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Skid Plate",
+        "description": "Learn more about skid plate repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-05&view=front"
+      }
+    },
+    "front-06": {
+      "name": "Advanced Engine Cooling",
+      "category": "Front services",
+      "tooltip": {
+        "title": "Advanced Engine Cooling",
+        "description": "Explore advanced engine cooling services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Advanced Engine Cooling",
+        "description": "Learn more about advanced engine cooling repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-06&view=front"
+      }
+    },
+    "front-07": {
+      "name": "Camera and Sensors",
+      "category": "Front services",
+      "tooltip": {
+        "title": "Camera and Sensors",
+        "description": "Explore camera and sensor services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Camera and Sensors",
+        "description": "Learn more about camera and sensor repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-07&view=front"
+      }
+    },
+    "front-08": {
+      "name": "PDC Sensors",
+      "category": "Front services",
+      "tooltip": {
+        "title": "PDC Sensors",
+        "description": "This service is shared across multiple front-view polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "PDC Sensors",
+        "description": "Multiple front-view polygon zones share this serviceId because they are the same PDC sensor feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=front-08&view=front"
+      }
+    },
+    "left-01": {
+      "name": "Water Filtration",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Water Filtration",
+        "description": "Explore water filtration services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Water Filtration",
+        "description": "Learn more about water filtration repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-01&view=left"
+      }
+    },
+    "left-02": {
+      "name": "Liquid Storage",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Liquid Storage",
+        "description": "Explore liquid storage services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Liquid Storage",
+        "description": "Learn more about liquid storage repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-02&view=left"
+      }
+    },
+    "left-03": {
+      "name": "Solar Battery Backup",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Solar Battery Backup",
+        "description": "Explore solar battery backup services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Solar Battery Backup",
+        "description": "Learn more about solar battery backup repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-03&view=left"
+      }
+    },
+    "left-04": {
+      "name": "Extra Storage Areas",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Extra Storage Areas",
+        "description": "Explore extra storage area services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Extra Storage Areas",
+        "description": "Learn more about extra storage area repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-04&view=left"
+      }
+    },
+    "left-05": {
+      "name": "Under Bed Storage",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Under Bed Storage",
+        "description": "Explore under bed storage services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Under Bed Storage",
+        "description": "Learn more about under bed storage repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-05&view=left"
+      }
+    },
+    "left-06": {
+      "name": "Bed",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Bed",
+        "description": "Explore bed services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Bed",
+        "description": "Learn more about bed repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-06&view=left"
+      }
+    },
+    "left-07": {
+      "name": "Lavatory",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Lavatory",
+        "description": "Explore lavatory services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Lavatory",
+        "description": "Learn more about lavatory repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-07&view=left"
+      }
+    },
+    "left-08": {
+      "name": "Refrigeration",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Refrigeration",
+        "description": "Explore refrigeration services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Refrigeration",
+        "description": "Learn more about refrigeration repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-08&view=left"
+      }
+    },
+    "left-09": {
+      "name": "Stove Tops",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Stove Tops",
+        "description": "Explore stove top services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Stove Tops",
+        "description": "Learn more about stove top repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-09&view=left"
+      }
+    },
+    "left-10": {
+      "name": "Side Windows",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Side Windows",
+        "description": "Explore side window services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Windows",
+        "description": "Learn more about side window repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-10&view=left"
+      }
+    },
+    "left-11": {
+      "name": "Kitchen Sink",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Kitchen Sink",
+        "description": "Explore kitchen sink services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Kitchen Sink",
+        "description": "Learn more about kitchen sink repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-11&view=left"
+      }
+    },
+    "left-12": {
+      "name": "Kitchen Cabinets",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Kitchen Cabinets",
+        "description": "Explore kitchen cabinet services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Kitchen Cabinets",
+        "description": "Learn more about kitchen cabinet repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-12&view=left"
+      }
+    },
+    "left-13": {
+      "name": "Floor Storage",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Floor Storage",
+        "description": "Explore floor storage services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Floor Storage",
+        "description": "Learn more about floor storage repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-13&view=left"
+      }
+    },
+    "left-14": {
+      "name": "Lounge Dining Area",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Lounge Dining Area",
+        "description": "Explore lounge dining area services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Lounge Dining Area",
+        "description": "Learn more about lounge dining area repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-14&view=left"
+      }
+    },
+    "left-15": {
+      "name": "Lounge Storage Areas",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Lounge Storage Areas",
+        "description": "Explore lounge storage area services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Lounge Storage Areas",
+        "description": "Learn more about lounge storage area repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-15&view=left"
+      }
+    },
+    "left-16": {
+      "name": "Side Awning",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Side Awning",
+        "description": "Explore side awning services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Awning",
+        "description": "Learn more about side awning repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-16&view=left"
+      }
+    },
+    "left-17": {
+      "name": "Roof Storage",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Roof Storage",
+        "description": "Explore roof storage services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Roof Storage",
+        "description": "Learn more about roof storage repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-17&view=left"
+      }
+    },
+    "left-18": {
+      "name": "Roof Rack",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Roof Rack",
+        "description": "Explore roof rack services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Roof Rack",
+        "description": "Learn more about roof rack repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-18&view=left"
+      }
+    },
+    "left-19": {
+      "name": "Roof Access Ladder",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Roof Access Ladder",
+        "description": "Explore roof access ladder services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Roof Access Ladder",
+        "description": "Learn more about roof access ladder repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-19&view=left"
+      }
+    },
+    "left-20": {
+      "name": "Solar Panels",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Solar Panels",
+        "description": "Explore solar panel services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Solar Panels",
+        "description": "Learn more about solar panel repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-20&view=left"
+      }
+    },
+    "left-21": {
+      "name": "Front CCTV System",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Front CCTV System",
+        "description": "Explore front CCTV system services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Front CCTV System",
+        "description": "Learn more about front CCTV system repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-21&view=left"
+      }
+    },
+    "left-22": {
+      "name": "Side Mirror Upgrades",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Side Mirror Upgrades",
+        "description": "Explore side mirror upgrade services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Mirror Upgrades",
+        "description": "Learn more about side mirror upgrade repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-22&view=left"
+      }
+    },
+    "left-23": {
+      "name": "Engine Monitoring",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Engine Monitoring",
+        "description": "Explore engine monitoring services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Engine Monitoring",
+        "description": "Learn more about engine monitoring repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-23&view=left"
+      }
+    },
+    "left-24": {
+      "name": "Access Side Steps",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Access Side Steps",
+        "description": "Explore access side step services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Access Side Steps",
+        "description": "Learn more about access side step repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-24&view=left"
+      }
+    },
+    "left-25": {
+      "name": "Front PDC Sensors",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Front PDC Sensors",
+        "description": "Explore front PDC sensor services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Front PDC Sensors",
+        "description": "Learn more about front PDC sensor repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-25&view=left"
+      }
+    },
+    "left-26": {
+      "name": "Rear and Side PDC Sensors",
+      "category": "Left side services",
+      "tooltip": {
+        "title": "Rear and Side PDC Sensors",
+        "description": "Explore rear and side PDC sensor services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Rear and Side PDC Sensors",
+        "description": "Learn more about rear and side PDC sensor repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=left-26&view=left"
+      }
+    },
+    "rearc-01": {
+      "name": "Bicycle Rack",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Bicycle Rack",
+        "description": "Explore bicycle rack services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Bicycle Rack",
+        "description": "Learn more about bicycle rack repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-01&view=rear-closed"
+      }
+    },
+    "rearc-02": {
+      "name": "PDC Sensors",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "PDC Sensors",
+        "description": "This service is shared across multiple rear-closed polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "PDC Sensors",
+        "description": "Multiple rear-closed polygon zones share this serviceId because they are the same PDC sensor feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-02&view=rear-closed"
+      }
+    },
+    "rearc-03": {
+      "name": "Spare Wheel",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Spare Wheel",
+        "description": "Explore spare wheel services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Spare Wheel",
+        "description": "Learn more about spare wheel repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-03&view=rear-closed"
+      }
+    },
+    "rearc-04": {
+      "name": "Access Ladder",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Access Ladder",
+        "description": "Explore access ladder services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Access Ladder",
+        "description": "Learn more about access ladder repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-04&view=rear-closed"
+      }
+    },
+    "rearc-05": {
+      "name": "Rear Camera",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Rear Camera",
+        "description": "Explore rear camera services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Rear Camera",
+        "description": "Learn more about rear camera repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-05&view=rear-closed"
+      }
+    },
+    "rearc-06": {
+      "name": "Rear Lights",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Rear Lights",
+        "description": "This service is shared across multiple rear-closed polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Rear Lights",
+        "description": "Multiple rear-closed polygon zones share this serviceId because they are the same rear light feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-06&view=rear-closed"
+      }
+    },
+    "rearc-07": {
+      "name": "Tow Hook",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Tow Hook",
+        "description": "Explore tow hook services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Tow Hook",
+        "description": "Learn more about tow hook repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-07&view=rear-closed"
+      }
+    },
+    "rearc-08": {
+      "name": "Side Awning",
+      "category": "Rear closed services",
+      "tooltip": {
+        "title": "Side Awning",
+        "description": "This service is shared across multiple rear-closed polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Awning",
+        "description": "Multiple rear-closed polygon zones share this serviceId because they are the same side awning feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearc-08&view=rear-closed"
+      }
+    },
+    "rearo-01": {
+      "name": "Easy Storage",
+      "category": "Rear open services",
+      "tooltip": {
+        "title": "Easy Storage",
+        "description": "Explore easy storage services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Easy Storage",
+        "description": "Learn more about easy storage repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearo-01&view=rear-open"
+      }
+    },
+    "rearo-02": {
+      "name": "Modifiable Bed",
+      "category": "Rear open services",
+      "tooltip": {
+        "title": "Modifiable Bed",
+        "description": "Explore modifiable bed services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Modifiable Bed",
+        "description": "Learn more about modifiable bed repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearo-02&view=rear-open"
+      }
+    },
+    "rearo-03": {
+      "name": "Low Voltage Lighting",
+      "category": "Rear open services",
+      "tooltip": {
+        "title": "Low Voltage Lighting",
+        "description": "Explore low voltage lighting services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Low Voltage Lighting",
+        "description": "Learn more about low voltage lighting repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=rearo-03&view=rear-open"
+      }
+    },
+    "right-19": {
+      "name": "Side Sensors",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Side Sensors",
+        "description": "Explore side sensor services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Sensors",
+        "description": "Learn more about side sensor repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-19&view=right"
+      }
+    },
+    "right-20": {
+      "name": "Side Lighting",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Side Lighting",
+        "description": "Explore side lighting services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Lighting",
+        "description": "Learn more about side lighting repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-20&view=right"
+      }
+    },
+    "right-21": {
+      "name": "Side Cameras",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Side Cameras",
+        "description": "Explore side camera services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Cameras",
+        "description": "Learn more about side camera repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-21&view=right"
+      }
+    },
+    "right-22": {
+      "name": "Panel Windows",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Panel Windows",
+        "description": "Explore panel window services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Panel Windows",
+        "description": "Learn more about panel window repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-22&view=right"
+      }
+    },
+    "right-23": {
+      "name": "Wheels",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Wheels",
+        "description": "Explore wheel services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Wheels",
+        "description": "Learn more about wheel repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-23&view=right"
+      }
+    },
+    "right-24": {
+      "name": "External Power Points",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "External Power Points",
+        "description": "Explore external power point services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "External Power Points",
+        "description": "Learn more about external power point repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-24&view=right"
+      }
+    },
+    "right-25": {
+      "name": "Access Panel",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Access Panel",
+        "description": "Explore access panel services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Access Panel",
+        "description": "Learn more about access panel repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-25&view=right"
+      }
+    },
+    "right-26": {
+      "name": "Water Tank Access Panel",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Water Tank Access Panel",
+        "description": "Explore water tank access panel services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Water Tank Access Panel",
+        "description": "Learn more about water tank access panel repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-26&view=right"
+      }
+    },
+    "right-27": {
+      "name": "Water Filler Point",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Water Filler Point",
+        "description": "Explore water filler point services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Water Filler Point",
+        "description": "Learn more about water filler point repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-27&view=right"
+      }
+    },
+    "right-28": {
+      "name": "Side Skirting Steps",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Side Skirting Steps",
+        "description": "Explore side skirting step services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Skirting Steps",
+        "description": "Learn more about side skirting step repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-28&view=right"
+      }
+    },
+    "right-29": {
+      "name": "Rollout Awning",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Rollout Awning",
+        "description": "Explore rollout awning services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Rollout Awning",
+        "description": "Learn more about rollout awning repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-29&view=right"
+      }
+    },
+    "right-30": {
+      "name": "Headlights",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Headlights",
+        "description": "Explore headlight services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Headlights",
+        "description": "Learn more about headlight repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-30&view=right"
+      }
+    },
+    "right-31": {
+      "name": "Side Mirrors",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Side Mirrors",
+        "description": "Explore side mirror services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Side Mirrors",
+        "description": "Learn more about side mirror repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-31&view=right"
+      }
+    },
+    "right-32": {
+      "name": "Front PDC Sensors",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Front PDC Sensors",
+        "description": "Explore front PDC sensor services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Front PDC Sensors",
+        "description": "Learn more about front PDC sensor repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-32&view=right"
+      }
+    },
+    "right-33": {
+      "name": "Roof Rack",
+      "category": "Right side services",
+      "tooltip": {
+        "title": "Roof Rack",
+        "description": "Explore roof rack services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Roof Rack",
+        "description": "Learn more about roof rack repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=right-33&view=right"
+      }
+    },
+    "underside-01": {
+      "name": "Engine Transmission Skid Plate",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Engine Transmission Skid Plate",
+        "description": "Explore engine transmission skid plate services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Engine Transmission Skid Plate",
+        "description": "Learn more about engine transmission skid plate repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-01&view=underside"
+      }
+    },
+    "underside-02": {
+      "name": "Rear Skid Plate",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Rear Skid Plate",
+        "description": "Explore rear skid plate services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Rear Skid Plate",
+        "description": "Learn more about rear skid plate repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-02&view=underside"
+      }
+    },
+    "underside-03": {
+      "name": "Cleaning | Rust Proofing and Sealing",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Cleaning | Rust Proofing and Sealing",
+        "description": "Explore underside cleaning, rust proofing and sealing services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Cleaning | Rust Proofing and Sealing",
+        "description": "Learn more about underside cleaning, rust proofing and sealing repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-03&view=underside"
+      }
+    },
+    "underside-04": {
+      "name": "Underside Service Areas",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Underside Service Areas",
+        "description": "Explore underside service area services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Underside Service Areas",
+        "description": "Learn more about underside service areas repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-04&view=underside"
+      }
+    },
+    "underside-05": {
+      "name": "Tow Hook Assembly",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Tow Hook Assembly",
+        "description": "Explore tow hook assembly services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Tow Hook Assembly",
+        "description": "Learn more about tow hook assembly repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-05&view=underside"
+      }
+    },
+    "underside-06": {
+      "name": "Transmission",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Transmission",
+        "description": "Explore transmission services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Transmission",
+        "description": "Learn more about transmission repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-06&view=underside"
+      }
+    },
+    "underside-07": {
+      "name": "Front Nudge Bar",
+      "category": "Underside services",
+      "tooltip": {
+        "title": "Front Nudge Bar",
+        "description": "Explore front nudge bar services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Front Nudge Bar",
+        "description": "Learn more about front nudge bar repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=underside-07&view=underside"
+      }
+    },
+    "top-01": {
+      "name": "Cockpit",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Cockpit",
+        "description": "Explore cockpit services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Cockpit",
+        "description": "Learn more about cockpit repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-01&view=top"
+      }
+    },
+    "top-02": {
+      "name": "Seating area",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Seating area",
+        "description": "Explore seating area services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Seating area",
+        "description": "Learn more about seating area repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-02&view=top"
+      }
+    },
+    "top-03": {
+      "name": "Table",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Table",
+        "description": "Explore table services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Table",
+        "description": "Learn more about table repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-03&view=top"
+      }
+    },
+    "top-04": {
+      "name": "Flooring",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Flooring",
+        "description": "Explore flooring services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Flooring",
+        "description": "Learn more about flooring repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-04&view=top"
+      }
+    },
+    "top-05": {
+      "name": "Restroom",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Restroom",
+        "description": "Explore restroom services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Restroom",
+        "description": "Learn more about restroom repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-05&view=top"
+      }
+    },
+    "top-06": {
+      "name": "Kitchen",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Kitchen",
+        "description": "Explore kitchen services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Kitchen",
+        "description": "Learn more about kitchen repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-06&view=top"
+      }
+    },
+    "top-07": {
+      "name": "Refrigeration",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Refrigeration",
+        "description": "Explore refrigeration services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Refrigeration",
+        "description": "Learn more about refrigeration repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-07&view=top"
+      }
+    },
+    "top-08": {
+      "name": "Bed",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Bed",
+        "description": "Explore bed services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Bed",
+        "description": "Learn more about bed repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-08&view=top"
+      }
+    },
+    "top-09": {
+      "name": "Entry Step",
+      "category": "Top services",
+      "tooltip": {
+        "title": "Entry Step",
+        "description": "Explore entry step services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Entry Step",
+        "description": "Learn more about entry step repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=top-09&view=top"
+      }
+    },
+    "roof-top-01": {
+      "name": "Roof Rack",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "Roof Rack",
+        "description": "Explore roof rack services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Roof Rack",
+        "description": "Learn more about roof rack repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-01&view=roof-top"
+      }
+    },
+    "roof-top-02": {
+      "name": "HI LED Lighting",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "HI LED Lighting",
+        "description": "This service is shared across multiple roof-top polygon locations in the same view.",
+        "image": ""
+      },
+      "modal": {
+        "title": "HI LED Lighting",
+        "description": "Multiple roof-top polygon zones share this serviceId because they are the same HI LED lighting feature at different positions around the vehicle. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-02&view=roof-top"
+      }
+    },
+    "roof-top-03": {
+      "name": "HVAC",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "HVAC",
+        "description": "Explore HVAC services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "HVAC",
+        "description": "Learn more about HVAC repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-03&view=roof-top"
+      }
+    },
+    "roof-top-04": {
+      "name": "Solar Panels",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "Solar Panels",
+        "description": "Explore solar panel services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Solar Panels",
+        "description": "Learn more about solar panel repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-04&view=roof-top"
+      }
+    },
+    "roof-top-05": {
+      "name": "Communications",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "Communications",
+        "description": "Explore communications services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Communications",
+        "description": "Learn more about communications repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-05&view=roof-top"
+      }
+    },
+    "roof-top-06": {
+      "name": "Storage",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "Storage",
+        "description": "Explore storage services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Storage",
+        "description": "Learn more about storage repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-06&view=roof-top"
+      }
+    },
+    "roof-top-07": {
+      "name": "Front Cameras",
+      "category": "Roof top services",
+      "tooltip": {
+        "title": "Front Cameras",
+        "description": "Explore front camera services and available options.",
+        "image": ""
+      },
+      "modal": {
+        "title": "Front Cameras",
+        "description": "Learn more about front camera repairs, maintenance and upgrade services. Edit this text in data/services.json.",
+        "image": "",
+        "buttonText": "View service information",
+        "link": "service-detail.html?service=roof-top-07&view=roof-top"
+      }
+    }
+  }
+}
