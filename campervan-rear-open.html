@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>campervan-rear-open | Interactive image map</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:clamp(12px,3vw,30px);font-family:system-ui,sans-serif;background:#f6f7fb;color:#222}
+main{max-width:1100px;margin:auto}h1{font-size:clamp(1.3rem,3vw,2rem)}
+.vehicle-view{position:relative;width:100%;max-width:1754px;margin-inline:auto;line-height:0}
+.vehicle-view img{display:block;width:100%;height:auto}
+.polygon-overlay{position:absolute;inset:0;width:100%;height:100%}
+.polygon-overlay polygon{fill:rgba(102,126,234,.08);stroke:rgba(102,126,234,.45);stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer;outline:none}
+.polygon-overlay polygon:is(:hover,:focus,.active){fill:rgba(255,215,0,.3);stroke:#b8860b;stroke-width:3}
+#area-info{min-height:2em;margin:12px auto;max-width:1754px;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>campervan-rear-open</h1>
+<div class="vehicle-view">
+    <img src="assets/images/campervan-rear-open.webp" width="1754" height="896" alt="campervan-rear-open" fetchpriority="high" decoding="async">
+    <svg class="polygon-overlay" viewBox="0 0 1754 896" preserveAspectRatio="none" aria-label="Interactive service areas">
+        <polygon points="576,572 1191,572 1201,571 1212,575 1217,584 1219,619 1219,689 1215,706 552,709 545,706 543,691 541,595 541,584 544,579 554,574" tabindex="0" role="button" aria-label="Easy Storage" data-index="0" />
+        <polygon points="524,565 1236,565 1233,505 1225,486 1213,474 1193,468 1200,456 1207,441 1213,421 1219,403 1219,393 1215,386 1204,387 1191,387 1171,390 1152,388 1138,386 1126,386 1113,386 1101,383 1096,379 1086,384 1078,394 1070,403 1062,409 1053,419 1042,438 731,436 722,426 713,418 705,411 699,408 686,408 675,397 661,386 654,383 646,386 639,386 631,387 620,387 611,392 597,392 581,388 571,387 563,399 562,411 567,429 573,441 575,449 580,458 572,465 559,473 546,476 533,482 526,490 523,505" tabindex="0" role="button" aria-label="Modifiable Bed" data-index="1" />
+        <polygon points="729,229 1048,224 1026,251 983,253 968,261 956,274 953,288 785,287" tabindex="0" role="button" aria-label="Low Voltage Lighting" data-index="2" />
+    </svg>
+</div>
+<div id="area-info" role="status" aria-live="polite">Select or hover over an area</div>
+</main>
+<script>
+const areas=["Easy Storage","Modifiable Bed","Low Voltage Lighting"];
+const info=document.querySelector('#area-info');
+const shapes=document.querySelectorAll('.polygon-overlay polygon');
+shapes.forEach(shape=>{
+  const show=()=>{shapes.forEach(p=>p.classList.remove('active'));shape.classList.add('active');info.textContent=areas[Number(shape.dataset.index)]};
+  shape.addEventListener('mouseenter',show);
+  shape.addEventListener('focus',show);
+  shape.addEventListener('click',show);
+  shape.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Campervan Interactive Service Explorer</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div id="loader" role="status" aria-live="polite">
+      <div class="loadbox">
+        <svg viewBox="0 0 220 130" aria-hidden="true">
+          <path d="M10 105 Q65 82 105 105 T210 105" fill="none" stroke="#53766a" stroke-width="3"/>
+          <path d="M50 40 H145 Q159 40 166 55 L179 83 H188 V102 H35 V55 Q35 40 50 40Z" fill="#d6f277"/>
+          <path d="M112 46H146Q151 46 154 54L165 72H112Z" fill="#203d3a"/>
+          <path d="M45 49H102V73H45Z" fill="#203d3a"/>
+          <path d="M53 55H82" stroke="#86aca1" stroke-width="2"/>
+          <circle cx="65" cy="103" r="15" fill="#172a2d"/>
+          <circle cx="65" cy="103" r="7" fill="#d6f277" class="wheel"/>
+          <circle cx="158" cy="103" r="15" fill="#172a2d"/>
+          <circle cx="158" cy="103" r="7" fill="#d6f277" class="wheel"/>
+          <path d="M75 21 85 9 93 21" fill="none" stroke="#d6f277" stroke-width="3"/>
+        </svg>
+        <h2>Preparing your campervan explorer</h2>
+        <p>Mapping services and getting your interactive views ready.</p>
+        <div class="loadtrack"><span></span></div>
+      </div>
+    </div>
+
+    <header>
+      <div class="brand">
+        <span class="mark">ATS</span>
+        CAMPERVAN SERVICES
+        <span style="font-weight:400;color:#8bad9f">/ Interactive explorer</span>
+      </div>
+      <div class="meta">Explore · Discover · Upgrade</div>
+      <button type="button" class="language-switch" data-language-switch aria-label="Mudar para português">
+        PT
+      </button>
+    </header>
+
+    <main>
+      <div class="eyebrow">Explore your vehicle</div>
+      <h1>Every angle. <em>Every possibility.</em></h1>
+      <p class="subtitle">
+        Choose a view of the campervan, hover over a highlighted service area for a quick preview,
+        or select an area for more details.
+      </p>
+
+      <section class="workspace" aria-label="Interactive campervan map">
+        <div class="workspace-head">
+          <div>
+            <h2>Campervan service map</h2>
+            <p>Rotate between available perspectives</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end;">
+            <span class="pill pill-highlight">F11 for full view</span>
+            <span class="pill">7 angles</span>
+          </div>
+        </div>
+
+        <nav id="tabs" class="view-nav" aria-label="Select campervan view"></nav>
+
+        <div class="visual-zone">
+          <div class="statusbar">
+            <div>
+              <b id="view-name">Right side view</b><br>
+              <small id="view-subtitle">Explore service zones</small>
+            </div>
+            <div class="pill" id="view-count">01 / 07</div>
+          </div>
+
+          <div class="view-swap" id="view-swap">
+            <div id="stage" class="image-stage"></div>
+          </div>
+
+          <div class="hud">
+            <p>Hover to preview · Click or tap for details · Use the arrow keys to switch views</p>
+            <div class="switchers">
+              <button class="arrow" id="previous" aria-label="Previous available view">‹</button>
+              <button class="arrow" id="next" aria-label="Next available view">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="legend">
+          <span><i class="dot"></i> Interactive service zones — move your pointer over the image</span>
+          <span><span class="counter" id="count">18</span> mapped areas in this view</span>
+        </div>
+      </section>
+
+      <p class="footnote">
+        Built by CTechDigital.com AtlaTecSol.com
+      </p>
+    </main>
+
+    <div id="tooltip" role="tooltip">
+      <div id="tipimage"></div>
+      <h3 id="tiptitle"></h3>
+      <p id="tipdesc"></p>
+      <small>Click to explore service →</small>
+    </div>
+
+    <div id="modal" class="dialog-backdrop" aria-hidden="true">
+      <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="close" id="close" aria-label="Close detail popup">×</button>
+        <div id="modal-image" class="modal-image"></div>
+        <div class="eyebrow">Campervan service area</div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+        <a id="modal-link" class="detail-link" href="service-detail.html">View service information ↗</a>
+      </section>
+    </div>
+
+    <script src="assets/js/language.js" defer></script>
+    <script src="assets/js/explorer.js" defer></script>
+  </body>
+</html>

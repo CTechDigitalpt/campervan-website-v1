@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Campervan service details</title>
+    <style>
+      :root {
+        --bg: #0c1518;
+        --panel: #172b2d;
+        --panel-border: #3a5652;
+        --text: #ecf6ee;
+        --muted: #b0c5be;
+        --accent: #d6f277;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: system-ui, sans-serif;
+      }
+
+      main {
+        max-width: 740px;
+        margin: 12vh auto;
+        padding: 30px;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      h1 {
+        font-size: clamp(34px, 6vw, 64px);
+        text-transform: capitalize;
+      }
+
+      article {
+        background: var(--panel);
+        border: 1px solid var(--panel-border);
+        border-radius: 20px;
+        padding: 32px;
+      }
+
+      p {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .tag {
+        color: var(--accent);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="campervan-service-explorer.html">← Back to interactive campervan</a>
+
+      <article>
+        <div class="tag" id="view"></div>
+        <h1 id="service">Campervan service</h1>
+
+        <p>
+          This is the example linked HTML service page. Add your full service
+          description, photographs, specifications, pricing, booking forms and
+          related content here.
+        </p>
+
+        <p>
+          Each polygon in the interactive viewer links here with its own service
+          and view information, ready for individual pages or CMS routes later.
+        </p>
+      </article>
+    </main>
+
+    <script>
+      const q = new URLSearchParams(location.search);
+
+      document.getElementById('service').textContent =
+        q.get('service') || 'Campervan service';
+
+      document.getElementById('view').textContent =
+        (q.get('view') || 'Campervan') + ' · Service information';
+    </script>
+  </body>
+</html>

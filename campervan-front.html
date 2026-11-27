@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>campervan-front | Interactive image map</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:clamp(12px,3vw,30px);font-family:system-ui,sans-serif;background:#f6f7fb;color:#222}
+main{max-width:1100px;margin:auto}h1{font-size:clamp(1.3rem,3vw,2rem)}
+.vehicle-view{position:relative;width:100%;max-width:1754px;margin-inline:auto;line-height:0}
+.vehicle-view img{display:block;width:100%;height:auto}
+.polygon-overlay{position:absolute;inset:0;width:100%;height:100%}
+.polygon-overlay polygon{fill:rgba(102,126,234,.08);stroke:rgba(102,126,234,.45);stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer;outline:none}
+.polygon-overlay polygon:is(:hover,:focus,.active){fill:rgba(255,215,0,.3);stroke:#b8860b;stroke-width:3}
+#area-info{min-height:2em;margin:12px auto;max-width:1754px;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>campervan-front</h1>
+<div class="vehicle-view">
+    <img src="assets/images/campervan-front.webp" width="1754" height="896" alt="campervan-front" fetchpriority="high" decoding="async">
+    <svg class="polygon-overlay" viewBox="0 0 1754 896" preserveAspectRatio="none" aria-label="Interactive service areas">
+        <polygon points="505,345 486,462 482,457 469,455 467,459 464,463 457,467 448,468 433,468 419,464 406,462 400,459 391,451 387,443 387,434 388,388 392,383 397,347 401,340 407,335 420,333 433,329 447,328 458,328 465,332 469,334 470,348 471,361 471,375 471,380 481,382 489,382 493,388" tabindex="0" role="button" aria-label="Side Mirrors" data-index="0" />
+        <polygon points="1245,345 1263,464 1268,459 1284,456 1288,461 1293,465 1297,468 1304,470 1319,467 1334,464 1350,459 1359,455 1361,447 1361,436 1361,431 1365,423 1364,409 1364,395 1359,385 1356,361 1353,353 1350,339 1342,334 1323,332 1308,331 1297,330 1289,330 1282,336 1282,347 1281,360 1281,374 1281,381 1273,381 1267,382 1260,387" tabindex="0" role="button" aria-label="Side Mirrors" data-index="1" />
+        <polygon points="638,809 692,652 699,638 708,627 721,617 733,608 747,603 766,599 990,598 1000,599 1014,604 1024,610 1034,617 1044,625 1048,634 1058,649 1066,662 1073,680 1094,733 1101,762 1109,782 1113,799 1115,809 1115,815 1110,822 1099,824 1089,826 1085,820 1082,824 677,828 669,823 666,818 662,824 653,826 647,827 639,820" tabindex="0" role="button" aria-label="Nudge Bar" data-index="2" />
+        <polygon points="777,622 786,623 791,625 801,631 805,637 809,647 811,656 808,668 802,679 780,683 783,691 770,691 759,686 751,673 748,660 748,650 751,638 757,632 766,625" tabindex="0" role="button" aria-label="High Intensity Lighting" data-index="3" />
+        <polygon points="975,622 984,625 991,628 995,632 1001,638 1006,652 1006,663 1001,673 998,680 988,688 976,691 965,691 953,681 947,673 941,657 944,642 948,635 955,629 962,623" tabindex="0" role="button" aria-label="High Intensity Lighting" data-index="4" />
+        <polygon points="496,707 586,725 590,725 595,730 590,740 583,751 576,763 570,771 562,777 535,771 510,768 498,765 487,758 484,742 485,728 485,712" tabindex="0" role="button" aria-label="High Intensity Lighting" data-index="5" />
+        <polygon points="1176,722 1258,706 1266,707 1267,712 1268,724 1268,737 1268,747 1265,757 1253,764 1235,770 1216,771 1201,775 1190,776 1180,769 1172,757 1164,746 1158,739 1158,731 1164,725" tabindex="0" role="button" aria-label="High Intensity Lighting" data-index="6" />
+        <polygon points="716,99 1040,102 1049,104 1052,112 1055,125 1051,135 1048,141 1038,144 712,144 703,140 697,134 693,120 692,109 702,102" tabindex="0" role="button" aria-label="High Intensity Lighting" data-index="7" />
+        <polygon points="777,691 982,690 982,732 979,744 970,749 937,750 921,750 904,750 895,749 894,754 898,759 898,770 897,780 889,782 880,783 872,779 868,770 868,766 873,762 872,753 778,750 774,744 770,733 772,733" tabindex="0" role="button" aria-label="Winch" data-index="8" />
+        <polygon points="705,781 1051,780 1060,784 1066,789 1075,801 1077,811 1081,816 1081,823 675,826 671,822 672,811 680,797 688,788 696,782" tabindex="0" role="button" aria-label="Skid Plate" data-index="9" />
+        <polygon points="644,546 664,548 684,550 710,552 727,552 753,553 778,553 806,553 830,553 851,553 875,555 898,554 926,553 956,553 986,553 1012,551 1032,551 1055,551 1078,549 1107,548 1109,562 1111,570 1165,563 1178,564 1171,579 1160,596 1146,615 1137,632 1126,651 1111,666 1094,676 1075,677 662,678 641,668 631,656 621,645 613,630 605,619 600,608 595,598 588,588 584,579 579,572 576,566 584,565 601,565 616,567 631,567 640,567 647,570" tabindex="0" role="button" aria-label="Advanced Engine Cooling" data-index="10" />
+        <polygon points="779,190 786,201 793,206 807,210 834,208 853,210 855,217 863,228 869,230 877,231 883,229 890,221 894,215 897,208 911,208 943,208 953,208 966,205 970,199 978,190" tabindex="0" role="button" aria-label="Camera and Sensors" data-index="11" />
+        <polygon points="633,705 638,707 643,711 644,720 640,727 633,729 626,726 622,720 623,708" tabindex="0" role="button" aria-label="PDC Sensors" data-index="12" />
+        <polygon points="1120,706 1126,706 1128,709 1130,715 1130,721 1126,726 1120,727 1113,724 1110,717 1112,708" tabindex="0" role="button" aria-label="PDC Sensors" data-index="13" />
+    </svg>
+</div>
+<div id="area-info" role="status" aria-live="polite">Select or hover over an area</div>
+</main>
+<script>
+const areas=["Side Mirrors","Side Mirrors","Nudge Bar","High Intensity Lighting","High Intensity Lighting","High Intensity Lighting","High Intensity Lighting","High Intensity Lighting","Winch","Skid Plate","Advanced Engine Cooling","Camera and Sensors","PDC Sensors","PDC Sensors"];
+const info=document.querySelector('#area-info');
+const shapes=document.querySelectorAll('.polygon-overlay polygon');
+shapes.forEach(shape=>{
+  const show=()=>{shapes.forEach(p=>p.classList.remove('active'));shape.classList.add('active');info.textContent=areas[Number(shape.dataset.index)]};
+  shape.addEventListener('mouseenter',show);
+  shape.addEventListener('focus',show);
+  shape.addEventListener('click',show);
+  shape.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});
+});
+</script>
+</body>
+</html>
