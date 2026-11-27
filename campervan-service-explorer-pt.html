@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Explorador Interativo de Serviços da Autocaravana</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div id="loader" role="status" aria-live="polite">
+      <div class="loadbox">
+        <svg viewBox="0 0 220 130" aria-hidden="true">
+          <path d="M10 105 Q65 82 105 105 T210 105" fill="none" stroke="#53766a" stroke-width="3"/>
+          <path d="M50 40 H145 Q159 40 166 55 L179 83 H188 V102 H35 V55 Q35 40 50 40Z" fill="#d6f277"/>
+          <path d="M112 46H146Q151 46 154 54L165 72H112Z" fill="#203d3a"/>
+          <path d="M45 49H102V73H45Z" fill="#203d3a"/>
+          <path d="M53 55H82" stroke="#86aca1" stroke-width="2"/>
+          <circle cx="65" cy="103" r="15" fill="#172a2d"/>
+          <circle cx="65" cy="103" r="7" fill="#d6f277" class="wheel"/>
+          <circle cx="158" cy="103" r="15" fill="#172a2d"/>
+          <circle cx="158" cy="103" r="7" fill="#d6f277" class="wheel"/>
+          <path d="M75 21 85 9 93 21" fill="none" stroke="#d6f277" stroke-width="3"/>
+        </svg>
+        <h2>A preparar o explorador da sua autocaravana</h2>
+        <p>A mapear os serviços e preparar as vistas interativas.</p>
+        <div class="loadtrack"><span></span></div>
+      </div>
+    </div>
+
+    <header>
+      <div class="brand">
+        <span class="mark">ATS</span>
+        SERVIÇOS DE AUTOCARAVANAS
+        <span style="font-weight:400;color:#8bad9f">/ Explorador interativo</span>
+      </div>
+      <div class="meta">Explorar · Descobrir · Atualizar</div>
+      <button type="button" class="language-switch" data-language-switch aria-label="Switch to English">
+        EN
+      </button>
+    </header>
+
+    <main>
+      <div class="eyebrow">Explore o seu veículo</div>
+      <h1>Todos os ângulos. <em>Todas as possibilidades.</em></h1>
+      <p class="subtitle">
+        Escolha uma vista da autocaravana, passe o cursor sobre uma área de serviço destacada para obter uma pré-visualização
+        ou selecione uma área para ver mais detalhes.
+      </p>
+
+      <section class="workspace" aria-label="Mapa interativo da autocaravana">
+        <div class="workspace-head">
+          <div>
+            <h2>Mapa de serviços da autocaravana</h2>
+            <p>Alterne entre as perspetivas disponíveis</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end;">
+            <span class="pill pill-highlight">F11 para vista completa</span>
+            <span class="pill">7 ângulos</span>
+          </div>
+        </div>
+
+        <nav id="tabs" class="view-nav" aria-label="Selecionar vista da autocaravana"></nav>
+
+        <div class="visual-zone">
+          <div class="statusbar">
+            <div>
+              <b id="view-name">Vista lateral direita</b><br>
+              <small id="view-subtitle">Explorar zonas de serviço</small>
+            </div>
+            <div class="pill" id="view-count">01 / 07</div>
+          </div>
+
+          <div class="view-swap" id="view-swap">
+            <div id="stage" class="image-stage"></div>
+          </div>
+
+          <div class="hud">
+            <p>Passe o cursor para pré-visualizar · Clique ou toque para ver detalhes · Use as teclas de seta para mudar de vista</p>
+            <div class="switchers">
+              <button class="arrow" id="previous" aria-label="Vista disponível anterior">‹</button>
+              <button class="arrow" id="next" aria-label="Próxima vista disponível">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="legend">
+          <span><i class="dot"></i> Zonas interativas de serviço — passe o cursor sobre a imagem</span>
+          <span><span class="counter" id="count">18</span> áreas mapeadas nesta vista</span>
+        </div>
+      </section>
+
+      <p class="footnote">
+        Desenvolvido por CTechDigital.com AtlaTecSol.com
+      </p>
+    </main>
+
+    <div id="tooltip" role="tooltip">
+      <div id="tipimage"></div>
+      <h3 id="tiptitle"></h3>
+      <p id="tipdesc"></p>
+      <small>Clique para explorar o serviço →</small>
+    </div>
+
+    <div id="modal" class="dialog-backdrop" aria-hidden="true">
+      <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="close" id="close" aria-label="Fechar janela de detalhes">×</button>
+        <div id="modal-image" class="modal-image"></div>
+        <div class="eyebrow">Área de serviço da autocaravana</div>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+        <a id="modal-link" class="detail-link" href="service-detail-pt.html">Ver informações do serviço ↗</a>
+      </section>
+    </div>
+
+    <script src="assets/js/language.js" defer></script>
+    <script src="assets/js/explorer.js" defer></script>
+  </body>
+</html>
