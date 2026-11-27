@@ -1,13 +1,13 @@
 {
   "defaultView": "right",
   "views": [
-    {"id":"right","label":"Lado direito","status":"Explorar mapa","image":"../assets/images/campervan-right.webp","width":1774,"height":887,"polygons":"polygons-right.json","enabled":true},
-    {"id":"front","label":"Frente","status":"Explorar mapa","image":"../assets/images/campervan-front.webp","width":1754,"height":896,"polygons":"polygons-front.json","enabled":true},
-    {"id":"rear-closed","label":"Traseira fechada","status":"Explorar mapa","image":"../assets/images/campervan-rear-closed.webp","width":1754,"height":896,"polygons":"polygons-rear-closed.json","enabled":true},
+    {"id":"right","label":"Lado direito","status":"Explorar mapa","image":"./assets/images/campervan-right.webp","width":1774,"height":887,"polygons":"polygons-right.json","enabled":true},
+    {"id":"front","label":"Frente","status":"Explorar mapa","image":"./assets/images/campervan-front.webp","width":1754,"height":896,"polygons":"polygons-front.json","enabled":true},
+    {"id":"rear-closed","label":"Traseira fechada","status":"Explorar mapa","image":"./assets/images/campervan-rear-closed.webp","width":1754,"height":896,"polygons":"polygons-rear-closed.json","enabled":true},
     {"id":"rear-open","label":"Traseira aberta","status":"Explorar mapa","image":"../assets/images/campervan-rear-open.webp","width":1754,"height":896,"polygons":"polygons-rear-open.json","enabled":true},
-    {"id":"left","label":"Lado esquerdo","status":"Explorar mapa","image":"../assets/images/campervan-left.webp","width":1983,"height":793,"polygons":"polygons-left.json","enabled":true},
-    {"id":"top","label":"Vista superior","status":"Explorar mapa","image":"../assets/images/campervan-top.webp","width":1984,"height":793,"polygons":"polygons-top.json","enabled":true},
-    {"id":"roof-top","label":"Topo do tejadilho","status":"Explorar mapa","image":"../assets/images/campervan-roof-top.webp","width":1754,"height":896,"polygons":"polygons-roof-top.json","enabled":true},
-    {"id":"underside","label":"Parte inferior","status":"Explorar mapa","image":"../assets/images/campervan-underside.webp","width":1774,"height":887,"polygons":"polygons-underside.json","enabled":true}
+    {"id":"left","label":"Lado esquerdo","status":"Explorar mapa","image":"./assets/images/campervan-left.webp","width":1983,"height":793,"polygons":"polygons-left.json","enabled":true},
+    {"id":"top","label":"Vista superior","status":"Explorar mapa","image":"./assets/images/campervan-top.webp","width":1984,"height":793,"polygons":"polygons-top.json","enabled":true},
+    {"id":"roof-top","label":"Topo do tejadilho","status":"Explorar mapa","image":"./assets/images/campervan-roof-top.webp","width":1754,"height":896,"polygons":"polygons-roof-top.json","enabled":true},
+    {"id":"underside","label":"Parte inferior","status":"Explorar mapa","image":"./assets/images/campervan-underside.webp","width":1774,"height":887,"polygons":"polygons-underside.json","enabled":true}
   ]
 }
